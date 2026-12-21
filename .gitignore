@@ -1,0 +1,12 @@
+# build trees
+**/source/out/
+**/source/build/
+output/
+# binaries built by CMake into the extension folder
+source/GMBasisTextures_gml/extensions/GMBasisTextures/*.pdb
+source/GMBasisTextures_gml/extensions/GMBasisTextures/*.lib
+source/GMBasisTextures_gml/extensions/GMBasisTextures/*.exp
+.DS_Store
+_work/
+tools/convert/basis_universal/
+tools/convert/build/

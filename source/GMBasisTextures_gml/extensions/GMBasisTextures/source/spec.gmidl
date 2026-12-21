@@ -1,0 +1,113 @@
+[gml_api]
+module GMBasisTextures;
+
+// GMBasisTextures: KTX2 textures with Basis Universal data for GameMaker, kept compressed on the graphics card where that works.
+//
+// Games use the functions of the script GMBasisTextures_Tools (basis_load, basis_get_sprite ...). The functions here are the
+// ones behind them on Windows, macOS, Linux, Android and iOS. HTML5 has its own ones, in the extension GMBasisTexturesWeb.
+
+[global, bind = typed_gml]
+enum BasisFormat : int32
+{
+    Rgba = 0, // not compressed, 32 bits per pixel: works everywhere
+    Bc1 = 1,  // 4 bits, pictures without transparency. HTML5 only: GameMaker freezes or shows rubbish on Windows
+    Bc3 = 2,  // 8 bits
+    Bc7 = 3,  // 8 bits, looks better than Bc3
+    Etc2 = 4, // 8 bits, without transparency 4. HTML5 only
+    Astc = 5  // 8 bits; a file made with larger ASTC blocks keeps them and needs less
+}
+
+// How the data in a file is stored
+[global, bind = typed_gml]
+enum BasisSource : int32
+{
+    Etc1s = 0,  // small files
+    Uastc = 1,  // good quality
+    Xuastc = 2, // small files, good quality. Not on HTML5
+    Astc = 3,   // Not on HTML5
+    Xubc7 = 4,  // Not on HTML5
+    Hdr = 5     // can't be loaded
+}
+
+[global, bind = typed_gml]
+enum BasisError : int32
+{
+    Ok = 0,
+    InvalidHandle = -1,   // not a texture of basis_load, or it was freed
+    InvalidArgument = -2,
+    OutOfMemory = -3,
+    NotFinished = -4,     // the texture is still loading
+    NotSupported = -5,    // not on this platform, or not this kind of file
+    FileNotFound = -6,
+    DamagedData = -7,
+    BufferTooSmall = -8,
+    Cancelled = -9,
+    LoadFailed = -10      // GameMaker did not take the texture
+}
+
+[global, bind = typed_gml]
+enum BasisStatus : int32
+{
+    None = 0,    // no such texture (any more)
+    Loading = 1,
+    Ready = 2,
+    Failed = 3
+}
+
+[global]
+class `[[BasisNativeInfo]]` prototype Object
+{
+    [field] property code : real { get; set; } // BasisError
+    [field] property message : string { get; set; }
+    [field] property width : real { get; set; }
+    [field] property height : real { get; set; }
+    [field] property levels : real { get; set; }
+    [field] property layers : real { get; set; }
+    [field] property source : real { get; set; } // BasisSource
+    [field] property block_width : real { get; set; }
+    [field] property block_height : real { get; set; }
+    [field] property alpha : bool { get; set; }
+    [field] property srgb : bool { get; set; }
+}
+
+// "1.0.0"
+[global, bind = typed_gml]
+function __basis_native_version() : string;
+
+// Of the last call that failed
+[global, bind = typed_gml]
+function __basis_native_error() : string;
+
+[global, bind = typed_gml, type_hint = BasisNativeInfo]
+function __basis_native_inspect([type_hint = buffer] data : gmval, size : real) : gmval;
+
+[global, bind = typed_gml]
+function __basis_native_metadata([type_hint = buffer] data : gmval, size : real, key : string) : string;
+
+// The bytes that a result has, or a BasisError. container: 0 = only the data, 1 = a file for texturegroup_add
+[global, bind = typed_gml]
+function __basis_native_size([type_hint = buffer] data : gmval, size : real, format : real, container : real, first : real, count : real, layer : real) : real;
+
+// At once, into a buffer. BasisError
+[global, bind = typed_gml]
+function __basis_native_decode([type_hint = buffer] data : gmval, size : real, format : real, container : real, first : real, count : real, layer : real, [type_hint = buffer] destination : gmval) : real;
+
+// On a thread, from a copy of the data. callback(job, code, message, bytes, milliseconds). Returns the job
+[global, bind = typed_gml]
+function __basis_native_start([type_hint = buffer] data : gmval, size : real, format : real, container : real, first : real, count : real, layer : real, [type_hint = func] callback : gmval) : real;
+
+// Copies the result of a job into a buffer and forgets the job
+[global, bind = typed_gml]
+function __basis_native_take(job : real, [type_hint = buffer] destination : gmval) : real;
+
+// No callback will come
+[global, bind = typed_gml]
+function __basis_native_drop(job : real) : real;
+
+// Every frame: finished jobs call back
+[global, bind = typed_gml]
+function __basis_native_frame() : real;
+
+// Waits for the threads and forgets all jobs. Also runs by itself when the game ends
+[global, finish_fn, bind = typed_gml]
+function __basis_native_shutdown() : unit;

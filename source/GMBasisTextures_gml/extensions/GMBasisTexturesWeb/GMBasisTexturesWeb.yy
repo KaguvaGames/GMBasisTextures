@@ -1,0 +1,373 @@
+{
+  "$GMExtension": "",
+  "%Name": "GMBasisTexturesWeb",
+  "androidactivityinject": null,
+  "androidclassname": "",
+  "androidcodeinjection": "",
+  "androidinject": null,
+  "androidmanifestinject": null,
+  "androidPermissions": [],
+  "androidProps": false,
+  "androidsourcedir": "",
+  "author": "Kaguva Games",
+  "classname": "",
+  "copyToTargets": 17179869216,
+  "description": "",
+  "exportToGame": true,
+  "extensionVersion": "1.0.0",
+  "files": [
+    {
+      "$GMExtensionFile": "v1",
+      "%Name": "",
+      "constants": [],
+      "copyToTargets": 17179869216,
+      "filename": "GMBasisTexturesWeb.js",
+      "final": "",
+      "functions": [
+        {
+          "$GMExtensionFunction": "",
+          "%Name": "__basis_web_formats",
+          "argCount": 0,
+          "args": [],
+          "documentation": "",
+          "externalName": "__basis_web_formats",
+          "help": "",
+          "hidden": true,
+          "kind": 5,
+          "name": "__basis_web_formats",
+          "resourceType": "GMExtensionFunction",
+          "resourceVersion": "2.0",
+          "returnType": 1
+        },
+        {
+          "$GMExtensionFunction": "",
+          "%Name": "__basis_web_inspect",
+          "argCount": 0,
+          "args": [
+            2,
+            2
+          ],
+          "documentation": "",
+          "externalName": "__basis_web_inspect",
+          "help": "",
+          "hidden": true,
+          "kind": 5,
+          "name": "__basis_web_inspect",
+          "resourceType": "GMExtensionFunction",
+          "resourceVersion": "2.0",
+          "returnType": 1
+        },
+        {
+          "$GMExtensionFunction": "",
+          "%Name": "__basis_web_fetch",
+          "argCount": 0,
+          "args": [
+            1
+          ],
+          "documentation": "",
+          "externalName": "__basis_web_fetch",
+          "help": "",
+          "hidden": true,
+          "kind": 5,
+          "name": "__basis_web_fetch",
+          "resourceType": "GMExtensionFunction",
+          "resourceVersion": "2.0",
+          "returnType": 2
+        },
+        {
+          "$GMExtensionFunction": "",
+          "%Name": "__basis_web_start",
+          "argCount": 0,
+          "args": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "documentation": "",
+          "externalName": "__basis_web_start",
+          "help": "",
+          "hidden": true,
+          "kind": 5,
+          "name": "__basis_web_start",
+          "resourceType": "GMExtensionFunction",
+          "resourceVersion": "2.0",
+          "returnType": 2
+        },
+        {
+          "$GMExtensionFunction": "",
+          "%Name": "__basis_web_prepare",
+          "argCount": 0,
+          "args": [
+            2
+          ],
+          "documentation": "",
+          "externalName": "__basis_web_prepare",
+          "help": "",
+          "hidden": true,
+          "kind": 5,
+          "name": "__basis_web_prepare",
+          "resourceType": "GMExtensionFunction",
+          "resourceVersion": "2.0",
+          "returnType": 2
+        },
+        {
+          "$GMExtensionFunction": "",
+          "%Name": "__basis_web_state",
+          "argCount": 0,
+          "args": [
+            2
+          ],
+          "documentation": "",
+          "externalName": "__basis_web_state",
+          "help": "",
+          "hidden": true,
+          "kind": 5,
+          "name": "__basis_web_state",
+          "resourceType": "GMExtensionFunction",
+          "resourceVersion": "2.0",
+          "returnType": 2
+        },
+        {
+          "$GMExtensionFunction": "",
+          "%Name": "__basis_web_code",
+          "argCount": 0,
+          "args": [
+            2
+          ],
+          "documentation": "",
+          "externalName": "__basis_web_code",
+          "help": "",
+          "hidden": true,
+          "kind": 5,
+          "name": "__basis_web_code",
+          "resourceType": "GMExtensionFunction",
+          "resourceVersion": "2.0",
+          "returnType": 2
+        },
+        {
+          "$GMExtensionFunction": "",
+          "%Name": "__basis_web_message",
+          "argCount": 0,
+          "args": [
+            2
+          ],
+          "documentation": "",
+          "externalName": "__basis_web_message",
+          "help": "",
+          "hidden": true,
+          "kind": 5,
+          "name": "__basis_web_message",
+          "resourceType": "GMExtensionFunction",
+          "resourceVersion": "2.0",
+          "returnType": 1
+        },
+        {
+          "$GMExtensionFunction": "",
+          "%Name": "__basis_web_value",
+          "argCount": 0,
+          "args": [
+            2,
+            1
+          ],
+          "documentation": "",
+          "externalName": "__basis_web_value",
+          "help": "",
+          "hidden": true,
+          "kind": 5,
+          "name": "__basis_web_value",
+          "resourceType": "GMExtensionFunction",
+          "resourceVersion": "2.0",
+          "returnType": 2
+        },
+        {
+          "$GMExtensionFunction": "",
+          "%Name": "__basis_web_copy",
+          "argCount": 0,
+          "args": [
+            2,
+            2
+          ],
+          "documentation": "",
+          "externalName": "__basis_web_copy",
+          "help": "",
+          "hidden": true,
+          "kind": 5,
+          "name": "__basis_web_copy",
+          "resourceType": "GMExtensionFunction",
+          "resourceVersion": "2.0",
+          "returnType": 2
+        },
+        {
+          "$GMExtensionFunction": "",
+          "%Name": "__basis_web_drop",
+          "argCount": 0,
+          "args": [
+            2
+          ],
+          "documentation": "",
+          "externalName": "__basis_web_drop",
+          "help": "",
+          "hidden": true,
+          "kind": 5,
+          "name": "__basis_web_drop",
+          "resourceType": "GMExtensionFunction",
+          "resourceVersion": "2.0",
+          "returnType": 2
+        },
+        {
+          "$GMExtensionFunction": "",
+          "%Name": "__basis_web_page",
+          "argCount": 0,
+          "args": [
+            2
+          ],
+          "documentation": "",
+          "externalName": "__basis_web_page",
+          "help": "",
+          "hidden": true,
+          "kind": 5,
+          "name": "__basis_web_page",
+          "resourceType": "GMExtensionFunction",
+          "resourceVersion": "2.0",
+          "returnType": 2
+        },
+        {
+          "$GMExtensionFunction": "",
+          "%Name": "__basis_web_empty",
+          "argCount": 0,
+          "args": [
+            2,
+            2
+          ],
+          "documentation": "",
+          "externalName": "__basis_web_empty",
+          "help": "",
+          "hidden": true,
+          "kind": 5,
+          "name": "__basis_web_empty",
+          "resourceType": "GMExtensionFunction",
+          "resourceVersion": "2.0",
+          "returnType": 1
+        },
+        {
+          "$GMExtensionFunction": "",
+          "%Name": "__basis_web_point",
+          "argCount": 0,
+          "args": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "documentation": "",
+          "externalName": "__basis_web_point",
+          "help": "",
+          "hidden": true,
+          "kind": 5,
+          "name": "__basis_web_point",
+          "resourceType": "GMExtensionFunction",
+          "resourceVersion": "2.0",
+          "returnType": 2
+        },
+        {
+          "$GMExtensionFunction": "",
+          "%Name": "__basis_web_detach",
+          "argCount": 0,
+          "args": [
+            2
+          ],
+          "documentation": "",
+          "externalName": "__basis_web_detach",
+          "help": "",
+          "hidden": true,
+          "kind": 5,
+          "name": "__basis_web_detach",
+          "resourceType": "GMExtensionFunction",
+          "resourceVersion": "2.0",
+          "returnType": 2
+        },
+        {
+          "$GMExtensionFunction": "",
+          "%Name": "__basis_web_share",
+          "argCount": 0,
+          "args": [
+            2,
+            2
+          ],
+          "documentation": "",
+          "externalName": "__basis_web_share",
+          "help": "",
+          "hidden": true,
+          "kind": 5,
+          "name": "__basis_web_share",
+          "resourceType": "GMExtensionFunction",
+          "resourceVersion": "2.0",
+          "returnType": 2
+        }
+      ],
+      "init": "",
+      "kind": 5,
+      "name": "",
+      "origname": "",
+      "ProxyFiles": [],
+      "resourceType": "GMExtensionFile",
+      "resourceVersion": "2.0",
+      "uncompress": false,
+      "usesRunnerInterface": false
+    }
+  ],
+  "gradleinject": null,
+  "hasConvertedCodeInjection": true,
+  "helpfile": "",
+  "HTML5CodeInjection": "",
+  "html5Props": false,
+  "IncludedResources": [],
+  "installdir": "",
+  "iosCocoaPodDependencies": "",
+  "iosCocoaPods": "",
+  "ioscodeinjection": "",
+  "iosdelegatename": "",
+  "iosplistinject": null,
+  "iosProps": false,
+  "iosSystemFrameworkEntries": [],
+  "iosThirdPartyFrameworkEntries": [],
+  "license": "",
+  "maccompilerflags": "",
+  "maclinkerflags": "",
+  "macsourcedir": "",
+  "name": "GMBasisTexturesWeb",
+  "options": [],
+  "optionsFile": "options.json",
+  "packageId": "",
+  "parent": {
+    "name": "GMBasisTextures",
+    "path": "GMBasisTextures.yyp"
+  },
+  "productId": "",
+  "resourceType": "GMExtension",
+  "resourceVersion": "2.0",
+  "sourcedir": "",
+  "supportedTargets": -1,
+  "tvosclassname": null,
+  "tvosCocoaPodDependencies": "",
+  "tvosCocoaPods": "",
+  "tvoscodeinjection": "",
+  "tvosdelegatename": "",
+  "tvosmaccompilerflags": "",
+  "tvosmaclinkerflags": "",
+  "tvosplistinject": null,
+  "tvosProps": false,
+  "tvosSystemFrameworkEntries": [],
+  "tvosThirdPartyFrameworkEntries": []
+}

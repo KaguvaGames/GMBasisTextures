@@ -1,0 +1,4 @@
+Basis Universal v2.50, https://github.com/BinomialLLC/basis_universal, tag v2_50, commit 9bebe16726b3a61c8c213eeee3b7cffb462ef34e, Apache-2.0
+  transcoder/   the folder "transcoder" of that repository, unmodified
+  zstd/         zstddeclib.c, zstd.h, zstd_errors.h of its folder "zstd" (Zstandard, BSD licence), unmodified
+  tools/convert uses its folder "encoder" too: tools/convert/get_encoder.sh fetches it, it is not in this repository
