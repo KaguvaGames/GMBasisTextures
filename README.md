@@ -140,6 +140,11 @@ It adds to a game:
 |---|---|
 | ![A floor in 3D](docs/pictures/floor.png) | ![Size and time](docs/pictures/measure.png) |
 
+## Support
+
+GMBasisTextures is free, also in games that you sell (see the licence). If it helps your game, you can support Kaguva Games
+on Ko-fi: https://ko-fi.com/kaguva. Tips pay for new extensions and test devices. They are never required.
+
 ## Licence
 
 Free, also for games that you sell: [LICENSE](LICENSE). Your credits must show this line:
