@@ -30,8 +30,8 @@ GameMaker has no official way to give the graphics card a compressed texture. Th
 | Windows | **BC7** or BC3: a quarter of the memory | yes | tested |
 | macOS | **BC3**: a quarter | no | tested |
 | HTML5 | **ASTC, BC7, BC3, BC1 or ETC2**, whatever the browser has: a quarter, or an eighth | yes, for sides that are powers of two | tested: BC7, BC3 and BC1 on a real graphics card, ASTC and ETC2 only with software drawing |
-| Android | **ASTC**: a quarter, if the device reports it; else plain pixels | no | only plain pixels were tested. GameMaker's Android runner has the code for ASTC, but the emulator's graphics card has no ASTC |
-| iOS | **ASTC**: a quarter, if GameMaker takes it; else plain pixels | no | only plain pixels were tested, in the simulator |
+| Android | **ASTC**: a quarter, if the device reports it; else plain pixels | no | tested on a real Pixel 9 (Mali graphics). The emulator has no ASTC and gets plain pixels |
+| iOS | **ASTC**: a quarter | no | tested on a real iPhone 13. The simulator has no ASTC and gets plain pixels |
 | Linux | plain pixels: **no memory is saved**. A bug in GameMaker's runner stops every compressed texture | no | tested |
 
 "Plain pixels" still saves download size and the game's time. At the start of the game the extension draws four known colours in each possible format and reads them back, so it never uses a format that doesn't really work.
@@ -70,6 +70,12 @@ Loading, the fastest of five tries. "Game waits" is time in which no frame can b
 | **macOS** (M1): PNG, full colour | 1508 KB | 52 ms | | 16.8 MB |
 | KTX2 `etc1s` | 300 KB | 1.0 ms | 10 ms | 4.2 MB (BC3) |
 | KTX2 `uastc` | 798 KB | 1.2 ms | 53 ms | 4.2 MB (BC3) |
+| **iPhone 13**: PNG, full colour | 1508 KB | 88 ms | | 16.8 MB |
+| KTX2 `etc1s` | 300 KB | 2.2 ms | 28 ms | 4.2 MB (ASTC) |
+| KTX2 `uastc` | 798 KB | 4.9 ms | 51 ms | 4.2 MB (ASTC) |
+| **Pixel 9**: PNG, full colour | 1508 KB | 88 ms | | 16.8 MB |
+| KTX2 `etc1s` | 300 KB | 5.8 ms | 33 ms | 4.2 MB (ASTC) |
+| KTX2 `uastc` | 798 KB | 5.6 ms | 28 ms | 4.2 MB (ASTC) |
 | **Linux** (virtual machine): PNG, full colour | 1508 KB | 187 ms | | 16.8 MB |
 | KTX2 `etc1s` | 300 KB | 15 ms | 49 ms | 16.8 MB (plain pixels) |
 | **HTML5** (Edge, Intel Iris Xe): PNG, full colour | 1508 KB | 170 ms | | 16.8 MB |
@@ -92,13 +98,15 @@ The demo tests itself. It draws loaded sprites, frames, nine slices, repeated te
 | HTML5 | 388 | 0 | headless Edge, all five formats, drawn in software |
 | HTML5 | 326 | 0 | headless Edge with a real Intel graphics card (BC7, BC3, BC1) |
 | Android | 240 | 0 | emulator (arm64, Android 15) |
+| Android | 272 | 0 | a real Pixel 9 (ASTC) |
 | iOS | 240 | 0 | simulator |
+| iOS | 272 | 0 | a real iPhone 13 (ASTC) |
 | The program `gmbasis` | 61 | 0 | on Windows, macOS and Linux |
 
 - **The C++ alone:** more than 180,000 checks with 16,500 damaged files, with the address and undefined behaviour sanitizers.
 - **Unpacked pixels are the same, byte for byte,** on all platforms.
 
-**Never tried:** a real Android phone, a real iPhone (so ASTC through GameMaker was never seen working), an Intel Mac, AMD and NVIDIA graphics cards, Firefox, Safari and Chrome, and games compiled with YYC.
+**Never tried:** Android phones without ASTC, an Intel Mac, AMD and NVIDIA graphics cards, Firefox, Safari and Chrome, and games compiled with YYC.
 
 ## Install
 
