@@ -21,6 +21,20 @@ if (basis_is_ready(texture)) draw_sprite(basis_get_sprite(texture, "spr_tree"), 
 
 [The guide](docs/GUIDE.md) explains every function. [Notes for developers](docs/HANDOFF.md) say how it is built and tested.
 
+## When to use it
+
+**A good choice for:**
+
+- Games with many large pictures that run out of graphics memory: a page takes 4.2 MB instead of 16.8 MB.
+- Loading levels without a stop: a 2048 x 2048 page held the game for 5.8 ms on a Pixel 9, against 88 ms with sprite_add.
+- One picture file for Windows, Mac, phones and browsers, each using the format its graphics card reads.
+
+**Better with something else:**
+
+- The smallest web download: PNG or WebP pages with 256 colours are usually as small or smaller, and need no extra 106 to 219 KB.
+- Only compressing your project's pages on one native platform: YoYo Games' GM-GPUTextureCompression does it with no code.
+- Pixel art, thin text and Linux games: compression can hurt fine details, and on Linux it saves no memory.
+
 ## What is possible, and what isn't
 
 GameMaker has no official way to give the graphics card a compressed texture. This is what works in runtime 2024.14.4:
