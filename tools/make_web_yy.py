@@ -12,7 +12,7 @@ for name, args in re.findall(r'^function (\w+)\((.*?)\)', (EXT / 'GMBasisTexture
                       "kind": 5, "name": name, "resourceType": "GMExtensionFunction", "resourceVersion": "2.0", "returnType": 1 if name in RETURNS_TEXT else 2})
 empty = {k: None for k in ("androidactivityinject", "androidinject", "androidmanifestinject", "gradleinject", "iosplistinject", "tvosplistinject", "options")}
 yy = {"$GMExtension": "", "%Name": "GMBasisTexturesWeb", "androidactivityinject": None, "androidclassname": "", "androidcodeinjection": "", "androidinject": None, "androidmanifestinject": None, "androidPermissions": [],
-      "androidProps": False, "androidsourcedir": "", "author": "Kaguva Games", "classname": "", "copyToTargets": HTML5, "description": "", "exportToGame": True, "extensionVersion": "1.0.0",
+      "androidProps": False, "androidsourcedir": "", "author": "Kaguva", "classname": "", "copyToTargets": HTML5, "description": "", "exportToGame": True, "extensionVersion": "1.0.0",
       "files": [{"$GMExtensionFile": "v1", "%Name": "", "constants": [], "copyToTargets": HTML5, "filename": "GMBasisTexturesWeb.js", "final": "", "functions": functions, "init": "", "kind": 5, "name": "", "origname": "",
                  "ProxyFiles": [], "resourceType": "GMExtensionFile", "resourceVersion": "2.0", "uncompress": False, "usesRunnerInterface": False}],
       "gradleinject": None, "hasConvertedCodeInjection": True, "helpfile": "", "HTML5CodeInjection": "", "html5Props": False, "IncludedResources": [], "installdir": "", "iosCocoaPodDependencies": "", "iosCocoaPods": "",

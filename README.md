@@ -164,13 +164,13 @@ It adds to a game:
 
 ## Support
 
-GMBasisTextures is free, also in games that you sell (see the licence). If it helps your game, you can support Kaguva Games
+GMBasisTextures is free, also in games that you sell (see the licence). If it helps your game, you can support Kaguva
 on Ko-fi: https://ko-fi.com/kaguva. Tips pay for new extensions and test devices. They are never required.
 
 ## Licence
 
 Free, also for games that you sell: [LICENSE](LICENSE). Your credits must show this line:
 
-    Uses GMBasisTextures by Kaguva Games
+    Uses GMBasisTextures by Kaguva
 
 The transcoder of Basis Universal is used under the Apache License 2.0, and Zstandard under its BSD licence: [LICENSE-THIRD-PARTY.txt](LICENSE-THIRD-PARTY.txt). "Basis Universal" is a trademark of Binomial LLC. Binomial has nothing to do with GMBasisTextures and doesn't recommend it.

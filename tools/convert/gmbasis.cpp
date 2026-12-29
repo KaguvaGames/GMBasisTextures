@@ -818,7 +818,7 @@ int unpack(const std::string& in, const std::string& out)
 }
 
 const char* kHelp =
-    "gmbasis " GMBASIS_VERSION ": pictures for GMBasisTextures, a GameMaker extension by Kaguva Games\n"
+    "gmbasis " GMBASIS_VERSION ": pictures for GMBasisTextures, a GameMaker extension by Kaguva\n"
     "\n"
     "  gmbasis [options] <pictures> -o page.ktx2     packs pictures into one texture page\n"
     "  gmbasis info page.ktx2                        shows what is inside\n"
